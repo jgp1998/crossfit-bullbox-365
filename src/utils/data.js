@@ -168,7 +168,7 @@ export const plans = [
   },
   {
     name: "Plan 5",
-    price: "$53.000 CLP",
+    price: "$63.000 CLP",
     description: "Acceso a 20 clases al mes, 5 dias a la semana.",
     benefits: [
       "Incluye clases especializadas los sabados",

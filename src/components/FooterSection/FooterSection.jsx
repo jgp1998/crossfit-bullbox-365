@@ -18,21 +18,21 @@ const FooterSection = () => {
         {/* Redes sociales */}
         <div className="flex gap-4">
           <a
-            href="https://instagram.com"
+            href="https://www.instagram.com/crossfit_bullbox365/"
             target="_blank"
             rel="noopener noreferrer"
             className="hover:text-orange-500 transition"
           >
             <FaInstagram size={20} />
           </a>
-          <a
+          {/* <a
             href="https://facebook.com"
             target="_blank"
             rel="noopener noreferrer"
             className="hover:text-orange-500 transition"
           >
             <FaFacebookF size={20} />
-          </a>
+          </a> */}
           <a
             href="https://wa.me/1234567890"
             target="_blank"
