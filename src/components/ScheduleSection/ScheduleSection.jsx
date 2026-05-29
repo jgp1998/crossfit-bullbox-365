@@ -10,10 +10,10 @@ const ScheduleSection = ({ data }) => {
         </h2>
         <div className="grid gap-8 md:grid-cols-2 text-left">
           <div className="rounded-xl shadow-sm shadow-orange-500 h-fit">
-            <img src="/horarioAM.jpeg" className="rounded-xl " alt="" />
+            <img src="/horarioAM.jpg" className="rounded-xl " alt="" />
           </div>
           <div className="rounded-xl shadow-sm shadow-orange-500">
-            <img src="/horarioPM.jpeg" alt="" className="rounded-xl" />
+            <img src="/horarioPM.jpg" alt="" className="rounded-xl" />
           </div>
 
           {/* {data.map((day, idx) => (
